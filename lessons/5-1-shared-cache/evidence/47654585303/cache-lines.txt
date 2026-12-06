@@ -1,0 +1,10 @@
+test-core	Restore Gradle cache (read only)	2026-12-06T13:22:23.8777746Z	Cache hit for: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+test-core	Restore Gradle cache (read only)	2026-12-06T13:22:30.7639410Z	Cache restored successfully
+test-core	Restore Gradle cache (read only)	2026-12-06T13:22:30.9074626Z	Cache restored from key: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+test-data	Restore Gradle cache (read only)	2026-12-06T13:22:26.6132068Z	Cache hit for: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+test-data	Restore Gradle cache (read only)	2026-12-06T13:22:33.8049884Z	Cache restored successfully
+test-data	Restore Gradle cache (read only)	2026-12-06T13:22:33.8401402Z	Cache restored from key: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+build-backend	Cache Gradle	2026-12-06T13:22:25.4265391Z	Cache hit for: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+build-backend	Cache Gradle	2026-12-06T13:22:36.2643254Z	Cache restored successfully
+build-backend	Cache Gradle	2026-12-06T13:22:36.5180876Z	Cache restored from key: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+build-backend	Post Cache Gradle	2026-12-06T13:22:56.6924442Z	Cache hit occurred on the primary key gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5, not saving cache.

@@ -1,0 +1,40 @@
+{
+ "run_id": "47654331329",
+ "label": "take-cold",
+ "branch": "take/l5-1-fixed",
+ "sha": "d0439d5",
+ "event": "workflow_dispatch",
+ "conclusion": "success",
+ "created_at": "2026-12-06T13:19:49Z",
+ "saved_by": "build-backend",
+ "refused": [],
+ "restore_at_start": {
+  "test-core": "not found",
+  "test-data": "not found",
+  "build-backend": "not found"
+ },
+ "build_backend_compile_tasks": 13,
+ "build_backend_from_cache": 0,
+ "build_backend_gradle_s": 205,
+ "runner_cpus": "cpu=2",
+ "jobs": {
+  "test-core": {
+   "started_at": "2026-12-06T13:19:52Z",
+   "completed_at": "2026-12-06T13:22:28Z",
+   "job_s": 156,
+   "conclusion": "success"
+  },
+  "test-data": {
+   "started_at": "2026-12-06T13:19:52Z",
+   "completed_at": "2026-12-06T13:23:15Z",
+   "job_s": 203,
+   "conclusion": "success"
+  },
+  "build-backend": {
+   "started_at": "2026-12-06T13:19:51Z",
+   "completed_at": "2026-12-06T13:23:29Z",
+   "job_s": 218,
+   "conclusion": "success"
+  }
+ }
+}

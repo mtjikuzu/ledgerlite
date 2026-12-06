@@ -1,0 +1,4 @@
+test-core	Restore Gradle cache (read only)	2026-12-06T13:03:39.4140934Z	Cache not found for input keys: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+build-backend	Cache Gradle	2026-12-06T13:03:41.8618442Z	Cache not found for input keys: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+build-backend	Post Cache Gradle	2026-12-06T13:06:41.7241446Z	Cache saved with key: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+test-data	Restore Gradle cache (read only)	2026-12-06T13:03:39.9197256Z	Cache not found for input keys: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5

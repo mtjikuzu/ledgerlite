@@ -1,0 +1,6 @@
+test-core	Cache Gradle	2026-12-06T13:01:46.0998081Z	Cache not found for input keys: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+test-core	Post Cache Gradle	2026-12-06T13:04:59.9217733Z	Failed to save: Unable to reserve cache with key gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5, another job may be creating this cache.
+build-backend	Cache Gradle	2026-12-06T13:01:45.7427068Z	Cache not found for input keys: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+build-backend	Post Cache Gradle	2026-12-06T13:05:32.6781578Z	Failed to save: Unable to reserve cache with key gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5, another job may be creating this cache.
+test-data	Cache Gradle	2026-12-06T13:01:46.0160495Z	Cache not found for input keys: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5
+test-data	Post Cache Gradle	2026-12-06T13:04:57.5420917Z	Cache saved with key: gradle-Linux-6a7ff86fe74ff783373b8496bb286fb95e79970df2f48f79252fda3257a363d5

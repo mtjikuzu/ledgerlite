@@ -1,0 +1,13 @@
+:libs:money	compiled
+:libs:ledger-core	compiled
+:libs:journal	compiled
+:libs:accounts	compiled
+:libs:posting	compiled
+:libs:importers	compiled
+:libs:audit	compiled
+:libs:tax	compiled
+:libs:invoicing	compiled
+:libs:payments	compiled
+:libs:reconciliation	compiled
+:libs:reporting	compiled
+:apps:api	compiled

@@ -1,0 +1,13 @@
+:libs:money	FROM-CACHE
+:libs:ledger-core	FROM-CACHE
+:libs:accounts	FROM-CACHE
+:libs:journal	FROM-CACHE
+:libs:importers	compiled
+:libs:posting	compiled
+:libs:audit	compiled
+:libs:tax	compiled
+:libs:payments	compiled
+:libs:invoicing	compiled
+:libs:reconciliation	compiled
+:libs:reporting	compiled
+:apps:api	compiled

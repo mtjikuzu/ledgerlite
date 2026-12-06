@@ -1,0 +1,43 @@
+{
+ "run_id": "47653600200",
+ "label": "cold-6",
+ "branch": "rehearsal/l5-1-broken",
+ "sha": "7684955",
+ "event": "workflow_dispatch",
+ "conclusion": "success",
+ "created_at": "2026-12-06T13:12:19Z",
+ "saved_by": "test-core",
+ "refused": [
+  "build-backend",
+  "test-data"
+ ],
+ "restore_at_start": {
+  "build-backend": "not found",
+  "test-core": "not found",
+  "test-data": "not found"
+ },
+ "build_backend_compile_tasks": 13,
+ "build_backend_from_cache": 0,
+ "build_backend_gradle_s": 208,
+ "runner_cpus": "cpu=2",
+ "jobs": {
+  "build-backend": {
+   "started_at": "2026-12-06T13:12:22Z",
+   "completed_at": "2026-12-06T13:16:02Z",
+   "job_s": 220,
+   "conclusion": "success"
+  },
+  "test-core": {
+   "started_at": "2026-12-06T13:12:22Z",
+   "completed_at": "2026-12-06T13:14:56Z",
+   "job_s": 154,
+   "conclusion": "success"
+  },
+  "test-data": {
+   "started_at": "2026-12-06T13:12:22Z",
+   "completed_at": "2026-12-06T13:15:42Z",
+   "job_s": 200,
+   "conclusion": "success"
+  }
+ }
+}
