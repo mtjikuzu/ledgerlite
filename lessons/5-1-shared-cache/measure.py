@@ -47,12 +47,12 @@ def measure(run_id: str) -> dict:
 
 def main() -> None:
     pairs = [l.split(None, 1) for l in open(sys.argv[1]) if l.strip() and not l.startswith("#")]
-    print(f"{'run':>12}  {'kind':<9} {'cache written by':<16} {'build-backend from cache':>24} {'gradle':>7} {'job':>6}")
+    print(f"{'run':>12}  {'kind':<11} {'cache saved by':<14} {'refused':>7}  {'build-backend from cache':>24} {'gradle':>7} {'job':>6}")
     for run_id, label in pairs:
         r = measure(run_id)
         fc = f"{r['from_cache']} of {r['compile_total']}"
         g = f"{r['gradle_s']}s" if r["gradle_s"] is not None else "-"
-        print(f"{r['run']:>12}  {label.strip():<9} {r['saved_by']:<16} {fc:>24} {g:>7} {r.get('job_s', 0):>5}s")
+        print(f"{r['run']:>12}  {label.strip():<11} {r['saved_by']:<14} {len(r['refused']):>7}  {fc:>24} {g:>7} {r.get('job_s', 0):>5}s")
 
 
 if __name__ == "__main__":
