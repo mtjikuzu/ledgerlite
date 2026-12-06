@@ -10,7 +10,7 @@ Contents, for every run in `results/runs-broken.txt` and `results/runs-fixed.txt
 - `<run id>/compile-tasks.txt`: the build-backend compileKotlin tasks and whether each one came from cache.
 - `logs/<run id>.log.gz`: the full job logs.
 
-Rebuild with `archive.py evidence results/runs-broken.txt results/runs-fixed.txt TAKE_FILE...` (needs `gh` and runs that have not expired). `groups.sh` reads `runs.tsv` only.
+Rebuild with `archive.py evidence results/runs-broken.txt results/runs-fixed.txt TAKE_FILE...` (needs `gh` and runs that have not expired). `groups.sh` (reuse runs grouped by who saved the cache; `--times` lists each group's sorted times) reads `runs.tsv` only, and `cachelines.sh RUN_ID [REGEX]` prints cache lines from an archived log.
 
 What the archive shows:
 
