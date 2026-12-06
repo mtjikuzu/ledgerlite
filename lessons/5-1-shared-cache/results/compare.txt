@@ -1,0 +1,12 @@
+cycle   before: from cache  gradle   after: from cache  gradle
+    1              8 of 13     76s            13 of 13     24s
+    2              8 of 13     67s            13 of 13     21s
+    3              4 of 13     78s            13 of 13     19s
+    4              8 of 13     56s            13 of 13     21s
+    5             13 of 13     16s            13 of 13     16s
+    6              4 of 13     69s            13 of 13     25s
+    7              4 of 13     59s            13 of 13     22s
+    8              4 of 13    102s            13 of 13     19s
+    9              4 of 13    108s            13 of 13     25s
+   10              8 of 13     63s            13 of 13     23s
+median                          68s                       21.5s

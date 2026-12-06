@@ -24,3 +24,15 @@ lessons/5-1-shared-cache/measure.sh lessons/5-1-shared-cache/results/runs-fixed.
 
 A cycle is: delete the branch caches, run the workflow once (cold, the jobs race to write), run it again (consumer,
 exact key hit). The table counts how many `compileKotlin` tasks in `build-backend` came FROM-CACHE.
+
+## Rehearsal results (6 Dec 2026, private repo, ubuntu-latest 2 vCPU runners)
+
+Ten cycles per state. Run IDs are in `results/runs-broken.txt` and `results/runs-fixed.txt`; the tables are the
+unedited output of `measure.sh` and `compare.sh` in `results/before.txt`, `results/after.txt` and `results/compare.txt`.
+
+- Broken: in every cold run exactly one job saved the cache and two were refused. The winner was test-core 5 times,
+  test-data 4 times and build-backend once. The next build-backend got 4, 8 or 13 of 13 compileKotlin tasks from cache,
+  matching the modules the winner had compiled. Median Gradle time of the consumer build-backend: 68 s.
+- Fixed: build-backend saved the cache in all 10 cold runs and every consumer build-backend got 13 of 13 from cache.
+  Median Gradle time: 21.5 s.
+- Gradle time is the `BUILD SUCCESSFUL in` line of the Build step. Job time includes checkout, Java setup and cache restore.

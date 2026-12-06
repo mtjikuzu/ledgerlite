@@ -1,0 +1,21 @@
+         run  kind        cache saved by refused  build-backend from cache  gradle    job
+ 47650964432  cold-1      test-data            2                   0 of 13    211s   223s
+ 47651325537  consumer-1  -                    0                   8 of 13     76s    96s
+ 47651492738  cold-2      test-data            2                   0 of 13    205s   218s
+ 47651845433  consumer-2  -                    0                   8 of 13     67s    82s
+ 47651986958  cold-3      test-core            2                   0 of 13    157s   173s
+ 47652332037  consumer-3  -                    0                   4 of 13     78s   101s
+ 47652553895  cold-4      test-data            2                   0 of 13    220s   233s
+ 47652954060  consumer-4  -                    0                   8 of 13     56s    76s
+ 47653107733  cold-5      build-backend        2                   0 of 13    140s   168s
+ 47653467165  consumer-5  -                    0                  13 of 13     16s    34s
+ 47653600200  cold-6      test-core            2                   0 of 13    208s   220s
+ 47653983123  consumer-6  -                    0                   4 of 13     69s    86s
+ 47654161024  cold-7      test-core            2                   0 of 13    207s   219s
+ 47654547570  consumer-7  -                    0                   4 of 13     59s    76s
+ 47654730003  cold-8      test-core            2                   0 of 13    213s   227s
+ 47655125819  consumer-8  -                    0                   4 of 13    102s   117s
+ 47655345663  cold-9      test-core            2                   0 of 13    206s   218s
+ 47655732450  consumer-9  -                    0                   4 of 13    108s   129s
+ 47655964895  cold-10     test-data            2                   0 of 13    209s   224s
+ 47656363223  consumer-10 -                    0                   8 of 13     63s    83s
